@@ -1,0 +1,21 @@
+# Arduino / PlatformIO build outputs
+*.bin
+*.elf
+*.hex
+*.o
+*.d
+.pio/
+build/
+
+# Secrets & local config
+*.env
+.env*
+secrets.h
+config.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
